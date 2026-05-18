@@ -1,0 +1,23 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {background-color:beige}
+
+#Logo {float:left;}
+#Icon {float:right}
+#Navigacion {clear:both;}
+
+#LeftContent {font-family:Arial;float:left; width:620px}
+#LeftContent h1 {color:saddlebrown; border-bottom:solid black 1px; margin:10px}
+#LeftContent img {border:solid black 1px;padding:5px 5px}
+
+#RightContent {font-family: 'Franklin Gothic Medium', 'Arial Narrow';float:right; width:260px}
+#RightContent h3 {color:rosybrown}
+
+#Footer {clear:both;}
+
+#Kotak {width:900px; background-color:white;margin:0px auto;}
+
+#kotaksatu {float:left; width:250px; background-color:gainsboro; margin-right:30px;border-top: solid brown 20px;}
+#kotakdua {float:left; width:250px; background-color:gainsboro; margin-right:30px;border-top: solid saddlebrown 20px;}
+#kotaktiga {float:left; width:250px; background-color:gainsboro; margin-right:30px;border-top: solid green 20px;}
